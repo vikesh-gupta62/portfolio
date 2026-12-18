@@ -4,14 +4,14 @@
 
 ## About
 
-- [About Vikesh](/#about): A student pursuing B.Sc. Agriculture and DCA while learning web development and design.
-- [Education](/#education): Education history and current studies.
-- [Skills](/#skills): Microsoft Word, Excel, PowerPoint and Tally Prime.
+- [About Vikesh](https://vikesh-gupta.vercel.app/#about): A student pursuing B.Sc. Agriculture and DCA while learning web development and design.
+- [Education](https://vikesh-gupta.vercel.app/#education): Education history and current studies.
+- [Skills](https://vikesh-gupta.vercel.app/#skills): Microsoft Word, Excel, PowerPoint and Tally Prime.
 
 ## Practice projects
 
-- [Projects](/#work): Student practice ideas, including study notes, class presentations, study tracking, a monthly budget planner and a crop growth presentation.
+- [Projects](https://vikesh-gupta.vercel.app/#work): Student practice ideas, including study notes, class presentations, study tracking, a monthly budget planner and a crop growth presentation.
 
 ## Contact
 
-- [Contact Vikesh](/#contact): Email and phone contact links.
+- [Contact Vikesh](https://vikesh-gupta.vercel.app/#contact): Email and phone contact links.

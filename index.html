@@ -7,17 +7,25 @@
       name="description"
       content="Vikesh Kumar Gupta is an India-based student learning web development, design, Microsoft Office and Tally Prime through practical projects."
     />
+    <link rel="canonical" href="https://vikesh-gupta.vercel.app/" />
     <meta name="author" content="Vikesh Kumar Gupta" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <meta name="theme-color" content="#090b10" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Vikesh Kumar Gupta Portfolio" />
+    <meta property="og:url" content="https://vikesh-gupta.vercel.app/" />
     <meta property="og:title" content="Vikesh Kumar Gupta | Student &amp; Aspiring Developer in India" />
     <meta property="og:description" content="Vikesh Kumar Gupta is an India-based student learning web development, design, Microsoft Office and Tally Prime through practical projects." />
     <meta property="og:locale" content="en_IN" />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:image" content="https://vikesh-gupta.vercel.app/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Vikesh Kumar Gupta, student and aspiring developer in India" />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Vikesh Kumar Gupta | Student &amp; Aspiring Developer in India" />
     <meta name="twitter:description" content="An India-based student learning web development, design, Microsoft Office and Tally Prime through practical projects." />
+    <meta name="twitter:image" content="https://vikesh-gupta.vercel.app/og-image.jpg" />
+    <meta name="twitter:image:alt" content="Vikesh Kumar Gupta, student and aspiring developer in India" />
     <script>
       const savedTheme = localStorage.getItem("portfolio-theme");
       if (savedTheme === "light" || savedTheme === "dark") {
@@ -28,24 +36,44 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Vikesh Kumar Gupta",
-        "description": "An India-based student learning web development, design, Microsoft Office and Tally Prime through practical projects.",
-        "jobTitle": "Student and aspiring developer",
-        "address": {
-          "@type": "PostalAddress",
-          "addressCountry": "IN"
-        },
-        "knowsAbout": [
-          "Web development",
-          "Web design",
-          "Microsoft Word",
-          "Microsoft Excel",
-          "Microsoft PowerPoint",
-          "Tally Prime"
-        ],
-        "sameAs": [
-          "https://github.com/vikesh-gupta62"
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://vikesh-gupta.vercel.app/#website",
+            "url": "https://vikesh-gupta.vercel.app/",
+            "name": "Vikesh Kumar Gupta Portfolio",
+            "inLanguage": "en-IN",
+            "publisher": {
+              "@id": "https://vikesh-gupta.vercel.app/#person"
+            }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://vikesh-gupta.vercel.app/#person",
+            "name": "Vikesh Kumar Gupta",
+            "url": "https://vikesh-gupta.vercel.app/",
+            "image": "https://vikesh-gupta.vercel.app/og-image.jpg",
+            "description": "An India-based student learning web development, design, Microsoft Office and Tally Prime through practical projects.",
+            "jobTitle": "Student and aspiring developer",
+            "address": {
+              "@type": "PostalAddress",
+              "addressCountry": "IN"
+            },
+            "knowsAbout": [
+              "Web development",
+              "Web design",
+              "Microsoft Word",
+              "Microsoft Excel",
+              "Microsoft PowerPoint",
+              "Tally Prime"
+            ],
+            "sameAs": [
+              "https://github.com/vikesh-gupta62"
+            ],
+            "mainEntityOfPage": {
+              "@id": "https://vikesh-gupta.vercel.app/#website"
+            }
+          }
         ]
       }
     </script>
