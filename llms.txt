@@ -1,0 +1,17 @@
+# Vikesh Kumar Gupta
+
+> Portfolio of Vikesh Kumar Gupta, an India-based student learning web development, design, Microsoft Office and Tally Prime.
+
+## About
+
+- [About Vikesh](/#about): A student pursuing B.Sc. Agriculture and DCA while learning web development and design.
+- [Education](/#education): Education history and current studies.
+- [Skills](/#skills): Microsoft Word, Excel, PowerPoint and Tally Prime.
+
+## Practice projects
+
+- [Projects](/#work): Student practice ideas, including study notes, class presentations, study tracking, a monthly budget planner and a crop growth presentation.
+
+## Contact
+
+- [Contact Vikesh](/#contact): Email and phone contact links.
